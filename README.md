@@ -1,6 +1,6 @@
 # OSS Contributions for asxvi
 
-_Last updated: 2026-10-15 09:00 CDT_
+_Last updated: 2026-11-05 09:03 CST_
 
 _Scoped to repos listed in repos.md_
 
@@ -9,7 +9,6 @@ _Scoped to repos listed in repos.md_
 | Repo | Merged PRs | Open PRs | Closed PRs | Issues Opened | Issues Commented | Total |
 |---|---|---|---|---|---|---|
 | duckdb/duckdb | 7 | 2 | 5 | 3 | 13 | 30 |
-| facebook/rocksdb | 0 | 1 | 0 | 0 | 2 | 3 |
 | facebookincubator/cinderx | 0 | 0 | 1 | 0 | 0 | 1 |
 
 ## Merged Pull Requests
@@ -24,9 +23,8 @@ _Scoped to repos listed in repos.md_
 
 ## Open Pull Requests
 
-- [duckdb/duckdb] [Fix/2619-Sequence nextval Skips Minimum Value at INT64_MIN Boundary](https://github.com/duckdb/duckdb/pull/26273)
 - [duckdb/duckdb] [fix information_schema.check_constraints source query](https://github.com/duckdb/duckdb/pull/26357)
-- [facebook/rocksdb] [Validate CuckooTableReader table geometry against file size](https://github.com/facebook/rocksdb/pull/15233)
+- [duckdb/duckdb] [Fix/2619-Sequence nextval Skips Minimum Value at INT64_MIN Boundary](https://github.com/duckdb/duckdb/pull/26273)
 
 ## Closed (Unmerged) Pull Requests
 
@@ -51,8 +49,6 @@ _Scoped to repos listed in repos.md_
 - [duckdb/duckdb] [NewVuln19 Signed Integer Overflow in IntegerDecimalCastOperation  HandleExponent → UBSAN Abort](https://github.com/duckdb/duckdb/issues/26215) (closed)
 - [duckdb/duckdb] [Bug102: OOB Vector Access in PIVOT Backwards-Compat Serialization via Zero-Argument map()](https://github.com/duckdb/duckdb/issues/25279) (closed)
 - [duckdb/duckdb] [Bug100: Out-of-Bounds Vector Access in `ConstructConstantFromExpression` map Branch](https://github.com/duckdb/duckdb/issues/25276) (closed)
-- [facebook/rocksdb] [[BUG] Crash / OOB read in CassandraValueMergeOperator when a merge operand is malformed (format.cc deserialization has no bounds checks)](https://github.com/facebook/rocksdb/issues/15212) (open)
-- [facebook/rocksdb] [[BUG] Crash / OOB read and SIGFPE in CuckooTableReader when cuckoo SST table properties are inconsistent with the file](https://github.com/facebook/rocksdb/issues/15213) (open)
 - [duckdb/duckdb] [Vuln184: Integer Truncation in `ArgMinMaxValueAssign::Assign` Leads to Heap Buffer Overflow with Large Strings](https://github.com/duckdb/duckdb/issues/25577) (closed)
 - [duckdb/duckdb] [Vuln45: Heap Buffer Overflow from uint32_t Blob-Offset Wraparound When Casting Large Rows to VARIANT](https://github.com/duckdb/duckdb/issues/25078) (closed)
 - [duckdb/duckdb] [v2: wrong order of missing parameters in prepared statements](https://github.com/duckdb/duckdb/issues/25299) (closed)
