@@ -1,6 +1,6 @@
 # OSS Contributions for asxvi
 
-_Last updated: 2026-11-23 09:00 CST_
+_Last updated: 2026-11-30 09:00 CST_
 
 _Scoped to repos listed in repos.md_
 
@@ -43,6 +43,7 @@ _Scoped to repos listed in repos.md_
 
 ## Issues Participation (not opened by me)
 
+- [duckdb/duckdb] [Bug33: Unbounded Recursion in VariantVisitor Array/Object Traversal Causes Stack Overflow](https://github.com/duckdb/duckdb/issues/25074) (closed)
 - [duckdb/duckdb] [v2: wrong order of missing parameters in prepared statements](https://github.com/duckdb/duckdb/issues/25299) (closed)
 - [duckdb/duckdb] [ORDER BY changes -0.0 to +0.0 for DOUBLE values](https://github.com/duckdb/duckdb/issues/25417) (closed)
 - [duckdb/duckdb] [ManualVuln7 information_schema.check_constraints Returns Duplicate Rows for Multi-Column CHECK Constraints](https://github.com/duckdb/duckdb/issues/26343) (open)
@@ -52,7 +53,6 @@ _Scoped to repos listed in repos.md_
 - [duckdb/duckdb] [Bug100: Out-of-Bounds Vector Access in `ConstructConstantFromExpression` map Branch](https://github.com/duckdb/duckdb/issues/25276) (closed)
 - [duckdb/duckdb] [Vuln184: Integer Truncation in `ArgMinMaxValueAssign::Assign` Leads to Heap Buffer Overflow with Large Strings](https://github.com/duckdb/duckdb/issues/25577) (closed)
 - [duckdb/duckdb] [Vuln45: Heap Buffer Overflow from uint32_t Blob-Offset Wraparound When Casting Large Rows to VARIANT](https://github.com/duckdb/duckdb/issues/25078) (closed)
-- [duckdb/duckdb] [Bug33: Unbounded Recursion in VariantVisitor Array/Object Traversal Causes Stack Overflow](https://github.com/duckdb/duckdb/issues/25074) (open)
 - [duckdb/duckdb] [calling `variant_extract( val, intliteral )` throws binder error "'variant_extract' expects the second argument to be of type VARCHAR or UINTEGER, not INTEGER"](https://github.com/duckdb/duckdb/issues/24941) (closed)
 - [duckdb/duckdb] [Vuln47: Signed Integer Overflow via Negation of INT64_MIN Interval Microseconds in TIME/TIMETZ Subtraction](https://github.com/duckdb/duckdb/issues/25084) (closed)
 - [duckdb/duckdb] [Decimal AVG Internal Overflow](https://github.com/duckdb/duckdb/issues/24067) (open)
